@@ -37,7 +37,7 @@ This repository presents selected leadership approaches and sanitized, illustrat
 | [OT risk and safe scanning](case-studies/04-ot-safe-scanning-and-remediation.md) | Balancing exposure reduction with production availability |
 | [Executive reporting framework](case-studies/05-executive-risk-reporting.md) | Turning operational data into leadership decisions |
 | [GRC and remediation integration](case-studies/06-governance-and-audit-integration.md) | Connecting remediation workflows with governance and audit evidence |
-| [Templates and checklists](frameworks-and-templates/README.md) | Reusable, generic program-management resources |
+| [Vulnerability Risk Prioritization Engine](tools/vulnerability-risk-prioritization-engine/README.md) | CVSS, EPSS, CISA KEV, exploitability, internet exposure, asset criticality, and service dependency scoring |\n| [Templates and checklists](frameworks-and-templates/README.md) | Reusable, generic program-management resources |
 
 ## Certifications
 
